@@ -1,0 +1,102 @@
+# Project decisions (Phase 0) — used by scripts in later phases
+
+
+
+project:
+
+  name: commodity_pricing_1
+
+  region: Tamil Nadu
+
+
+
+crops:
+
+  - Rice
+
+  - Wheat
+
+  - Maize
+
+  - Cotton
+
+  - Gram
+
+
+
+# TN Excel sheet names (Crop List TN.xlsx)
+
+tn_crop_sheets:
+
+  Rice: Rice
+
+  Wheat: Wheat
+
+  Maize: Maize
+
+  Cotton: Cotton
+
+  Gram: Gram
+
+
+
+data:
+
+  raw_dir: raw_data
+
+  processed_dir: data/processed
+
+  tn_workbook: Crop List TN.xlsx
+
+  global_workbook: Rough India and Global Level Crop Data.xlsx
+
+
+
+split:
+
+  # Time-based split (not random 80/20)
+
+  train_start: "2011-01-01"
+
+  train_end: "2020-12-31"
+
+  test_start: "2021-01-01"
+
+  test_end: "2024-12-31"
+
+
+
+target:
+
+  column: price
+
+  unit: Rs_per_quintal
+
+  frequency: monthly
+
+
+
+forecast:
+
+  start: "2025-01-01"
+
+  end: "2028-12-01"
+
+  model_pick: "artifacts/metrics/best_model_per_crop_v2.csv"
+
+
+
+models:
+
+  classical: sarima
+
+  ml:
+
+    - xgboost
+
+    - lightgbm
+
+    - random_forest
+
+
+

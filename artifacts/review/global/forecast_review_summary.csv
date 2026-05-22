@@ -1,0 +1,6 @@
+crop,model,history_end,last_hist_price_rs_quintal,forecast_start,forecast_end,forecast_months,forecast_mean_rs_quintal,forecast_end_rs_quintal,pct_change_vs_last_hist,backtest_mae,backtest_rmse,backtest_mape_pct
+Rice,naive_last,2024-12-01,4219.0,2025-01-01,2028-12-01,48,4219.0,4219.0,0.0,72.21,104.92,2.11
+Wheat,naive_last,2024-12-01,4458.0,2025-01-01,2028-12-01,48,4458.0,4458.0,0.0,100.29,128.05,2.7
+Maize,naive_last,2024-12-01,2788.0,2025-01-01,2028-12-01,48,2788.0,2788.0,0.0,114.62,143.76,4.24
+Cotton,naive_last,2024-12-01,37393.33,2025-01-01,2028-12-01,48,37393.33,37393.33,0.0,3296.81,4747.71,6.98
+Gram,naive_last,2024-12-01,10400.0,2025-01-01,2028-12-01,48,10400.0,10400.0,0.0,168.12,255.13,2.13

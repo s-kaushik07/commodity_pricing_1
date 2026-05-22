@@ -1,0 +1,6 @@
+crop,model,period,months_compared,note,test_mae,test_rmse,test_mape
+Cotton,naive_last,2021-01-01 to 2024-12-01,48,Model trained only on 2011-2020; these years were not used in training,3296.8055555555566,4747.713484755935,6.975540812191196
+Gram,naive_last,2021-01-01 to 2024-12-01,48,Model trained only on 2011-2020; these years were not used in training,168.125,255.13221654010428,2.1275671615667164
+Maize,naive_last,2021-01-01 to 2024-12-01,48,Model trained only on 2011-2020; these years were not used in training,114.625,143.76173865114458,4.238013762071063
+Rice,naive_last,2021-01-01 to 2024-12-01,48,Model trained only on 2011-2020; these years were not used in training,72.20833333333333,104.9188426435722,2.1088530391864997
+Wheat,naive_last,2021-01-01 to 2024-12-01,48,Model trained only on 2011-2020; these years were not used in training,100.29166666666667,128.05223543538784,2.703515293631284

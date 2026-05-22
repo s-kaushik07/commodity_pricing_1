@@ -1,0 +1,6 @@
+crop,model_used,comparison_period,months_compared,MAE_Rs_per_quintal,RMSE_Rs_per_quintal,MAPE_percent,training_note
+Cotton,naive_last,2021-01-01 to 2024-12-01,48,3296.81,4747.71,6.98,Model trained on 2011-2020 only; these months were NOT in training
+Gram,naive_last,2021-01-01 to 2024-12-01,48,168.12,255.13,2.13,Model trained on 2011-2020 only; these months were NOT in training
+Maize,naive_last,2021-01-01 to 2024-12-01,48,114.62,143.76,4.24,Model trained on 2011-2020 only; these months were NOT in training
+Rice,naive_last,2021-01-01 to 2024-12-01,48,72.21,104.92,2.11,Model trained on 2011-2020 only; these months were NOT in training
+Wheat,naive_last,2021-01-01 to 2024-12-01,48,100.29,128.05,2.7,Model trained on 2011-2020 only; these months were NOT in training
